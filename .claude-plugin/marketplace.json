@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "kit-diseno-teleton",
+  "description": "Kit de diseño para Claude Code: presentaciones, documentos Word y PDF en español, con la estética de Teletón como una de las opciones.",
+  "owner": {
+    "name": "Kit Diseño Teletón"
+  },
+  "plugins": [
+    {
+      "name": "diseno-teleton",
+      "description": "Diseño de presentaciones (PowerPoint), documentos Word y PDF en español, para cualquier tema: estilo Teletón, institucional sobrio, editorial, minimalista, temas de theme-factory o la marca que traigas. Incluye revisión visual y cómo sumar skills de diseño complementarias.",
+      "source": "./plugins/diseno-teleton",
+      "category": "productivity",
+      "keywords": ["diseno", "pptx", "docx", "pdf", "presentaciones", "teleton"]
+    }
+  ]
+}
